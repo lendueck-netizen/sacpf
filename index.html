@@ -49,7 +49,7 @@ function startG(a,b){AIC={};G={tm:[a,b],sc:[0,0],q:1,clk:900,po:0,pos:0,dn:1,tg:
  G.k1=Math.random()<.5?0:1;G.po=G.k1;L(`Coin flip: ${nm(1-G.k1)} receives.`);RL=[];G.inj=[0,1].map(i=>carry(G.tm[i]));fixLU();render()}
 function spend(s){const c=G.clk,late=(G.q==2||G.q==4);if(late&&c<=180)s=20;else if(late&&c-s<180)s=c-180;G.clk=Math.max(0,c-s)}
 function flip(){G.po=1-G.po;G.pos=110-G.pos;G.dn=1;G.tg=10;G.hist=[]}
-function sc(i,p){G.sc[i]+=p;(G.sch=G.sch||[0,0])[i]=1}
+function sc(i,p){G.sc[i]+=p;if(!G.sch)G.sch=[0,0];G.sch[1-i]=0;G.sch[i]=1} // highlight stays on the team that last scored until the next scrimmage play
 function xp(i){const K=tm(i).place_kicking,r=r2(i,'Convert kick',t=>K.convert[t][0]),a=K.convert[r][0],res=a=='-K2-'?K.convert[r2(i,'Convert, second column',t=>K.convert[t][1])][1]:a;
  if(res=='GD'){sc(i,1);L('Convert is good (+1).')}else L('Convert no good.')}
 function td(i){sc(i,6);L(`TOUCHDOWN ${nm(i)}! (+6)`);xp(i);G.po=i;G.pos=0;G.ph='kick'}
@@ -150,14 +150,35 @@ function opts(){const o=O(),lu=G.lu[G.po],a=[],nmz={S:'Short',M:'Medium',L:'Long
   if(!blk('p:'+n))['S','M','L'].forEach((d,i)=>{if(c.rec[2][i]!==''&&!(d=='L'&&110-G.pos<=5))a.push([d,n,`${nmz[d]} pass → ${n} (${p})`])})}
  a.push(['punt','','Punt']);if(fgOK())a.push(['fg','','Field goal']);return a}
 function pick(i){const o=G.opts[i];play(o[0],o[1])}
-const SEL0=()=>({t:null,d:null,p:null}),PT=[['run','Run'],['pass','Pass'],['punt','Punt'],['fg','Field goal']];
+const SEL0=()=>({t:null,d:null,p:null,i:null}),PT=[['run','Run'],['pass','Pass'],['punt','Punt'],['fg','Field goal']];
 function legal(){const lu=G.lu[G.po];return G.opts.map((o,i)=>({i,t:o[0]=='run'?'run':(o[0]=='punt'||o[0]=='fg')?o[0]:'pass',d:o[0].length==1?o[0]:null,p:OP.find(q=>lu[q]===o[1])||null}))}
 function en(f,v){const s=G.sel;return legal().some(l=>l[f]===v&&['t','d','p'].every(g=>g==f||s[g]==null||l[g]===s[g]))}
 function sel_(f,v){G.sel[f]=G.sel[f]===v?null:v;render()}
 function clr(){G.sel=SEL0();render()}
 function btn(f,v,label){const on=G.sel[f]===v,ok=on||en(f,v);return `<button ${ok?'':'disabled'} style="${on?'outline:3px solid #0c5a3a;font-weight:700':''}" onclick="sel_('${f}','${v}')">${label}</button>`}
 function avTag(n){if(G.sel.t!='pass'||!G.sel.d||!n)return '';const c=O().receivers[n]||O().backs[n];if(!c)return '';const i='SML'.indexOf(G.sel.d);if(c.rec[2][i]==='')return '<br><small>no ' +{S:'short',M:'medium',L:'long'}[G.sel.d]+' column</small>';return '<br><small>avg '+av(r=>val(c.rec[r][i])).toFixed(1)+' yds</small>'}
-function playUI(){const s=G.sel,lu=G.lu[G.po],row=(t,b)=>`<div style="margin:6px 0"><small>${t}</small><br>${b}</div>`,
+let PUI='grid';try{PUI=localStorage.getItem('sacpfPlayUI')||'grid'}catch(e){}
+function setPUI(v){PUI=v;try{localStorage.setItem('sacpfPlayUI',v)}catch(e){}render()}
+function gtap(i){const o=G.opts[i];if(!o)return;if((o[0]=='punt'||o[0]=='fg')&&G.dn==3){pick(i);return} // punt / field goal on 3rd down: one tap calls it
+ G.sel.i=G.sel.i===i?null:i;render()}
+function gridUI(){const lu=G.lu[G.po],oc=O(),sel=G.sel.i;
+ const mean=(c,k)=>av(r=>val(c.run[r][k])),runAvg=c=>[0,1,2,3,4].reduce((a,k)=>a+mean(c,k),0)/5;
+ const B=(i,main,sub,off)=>`<button class=gb ${off?'disabled':''} style="${i!=null&&i===sel?'outline:3px solid var(--gr);font-weight:700':''}" ${off?'':`onclick="gtap(${i})"`}>${main}<small>${sub}</small></button>`;
+ const find=(t,n)=>{const i=G.opts.findIndex(o=>o[0]==t&&o[1]===n);return i<0?null:i};
+ const grp=(title,items)=>`<div style="font-weight:700;font-size:.85em;margin:10px 0 3px;color:var(--grt)">${title}</div><div class=gg>${items.join('')}</div>`;
+ const runs=['HB','FB','WB'].filter(p=>lu[p]).map(p=>{const n=lu[p],c=card(oc,n),i=find('run',n);return i!=null?B(i,`${p} ${n}`,`avg ${runAvg(c).toFixed(1)} yds`,false):B(null,`${p} ${n}`,c&&c.run?'not available':'cannot run',true)});
+ const pass=(d,lab,k)=>grp(lab+' pass',['SE','FL','TE','HB','FB','WB'].filter(p=>lu[p]).map(p=>{const n=lu[p],c=card(oc,n),i=find(d,n);
+  if(i!=null)return B(i,`${p} ${n}`,`avg ${av(r=>val(c.rec[r][k])).toFixed(1)} yds`,false);
+  const none=!c||!c.rec||c.rec[2][k]==='';return B(null,`${p} ${n}`,none?'no '+lab.toLowerCase()+' column':(d=='L'&&110-G.pos<=5?'too close to goal':'not available'),true)}));
+ const ip=find('punt',''),ig=find('fg',''),third=G.dn==3;
+ const kick=[ip!=null?B(ip,'Punt',third?'one tap on 3rd down':'',false):'',ig!=null?B(ig,'Field goal',(third?'one tap on 3rd down':''),false):''].join('');
+ const cur=sel!=null&&G.opts[sel]?G.opts[sel][2]:null;
+ return `<style>.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}.gb{margin:0!important;text-align:left;min-height:48px}.gb small{display:block;opacity:.7;font-weight:400}</style>`+
+  grp('Run',runs)+pass('S','Short',0)+pass('M','Medium',1)+pass('L','Long',2)+grp('Kick',[kick])+
+  `<div style="margin-top:10px"><button class=big ${cur?'':'disabled'} onclick="pick(${sel==null?0:sel})">Call play${cur?': '+cur.replace(/ \(.*\)$/,''):''}</button></div>`+
+  `<p><small>Tap a play, then press Call play. <a href="#" onclick="setPUI('steps');return false">Use the step-by-step builder instead</a></small></p>`}
+function playUI(){if(PUI=='grid')return gridUI();return stepUI()+`<p><small><a href="#" onclick="setPUI('grid');return false">Use the one-tap grid instead</a></small></p>`}
+function stepUI(){const s=G.sel,lu=G.lu[G.po],row=(t,b)=>`<div style="margin:6px 0"><small>${t}</small><br>${b}</div>`,
  done=s.t=='punt'||s.t=='fg'||(s.t=='run'&&s.p)||(s.t=='pass'&&s.d&&s.p),
  m=legal().find(l=>l.t==s.t&&(s.t=='punt'||s.t=='fg'||(l.p==s.p&&(s.t=='run'||l.d==s.d))));
  return row('1. Type of play',PT.map(x=>btn('t',x[0],x[1])).join(''))+row('2. Pass distance',[['S','Short'],['M','Medium'],['L','Long']].map(x=>btn('d',x[0],x[1])).join(''))+
@@ -640,8 +661,8 @@ render();
 /* ---- display and rules tweaks ---- */
 {const h0=window.stHook;window.stHook=m=>{if(/enalt|nterference/i.test(m))PENP=true;return h0(m)}}
 {const pl=window.play;window.play=function(...a){PENP=false;if(G){G.bn='';G.sch=[0,0]}return pl.apply(this,a)}}
-{const gg=window.go;window.go=function(...a){PENP=false;if(G){G.bn='';G.sch=[0,0]}return gg.apply(this,a)}}
-{const os=window.onside;window.onside=function(...a){if(G){G.bn='';G.sch=[0,0]}return os.apply(this,a)}}
+{const gg=window.go;window.go=function(...a){PENP=false;if(G){G.bn=''}return gg.apply(this,a)}}
+{const os=window.onside;window.onside=function(...a){if(G){G.bn=''}return os.apply(this,a)}}
 let _ll=null;{const r1=window.render;window.render=function(){const tp=document.getElementById('tbp');if(tp)tp.remove();r1();const m=document.querySelector('main');if(m)m.classList.toggle('wide',!!G&&G.ph!='lineup');
  if(G&&G.log){const n=G.log.length;if(_ll!==null&&n!==_ll&&G.ph!='lineup'&&!STV){const sb=document.getElementById('sb');if(sb){const r=sb.getBoundingClientRect();if(r.top<0||r.top>window.innerHeight*.4)sb.scrollIntoView({block:'start'})}}_ll=n}else _ll=null}}
 

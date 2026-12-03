@@ -1,0 +1,2138 @@
+{
+ "team": "Winnipeg Blue Bombers",
+ "year": 1960,
+ "short": "BOMBERS",
+ "qb_passing": {
+  "Ploen": {
+   "num": "QB1",
+   "rating": -5,
+   "imp": "Import",
+   "name": "Kenny Ploen",
+   "passing": {
+    "2": [
+     "",
+     "",
+     "",
+     "F",
+     ""
+    ],
+    "3": [
+     "C",
+     "P",
+     "P",
+     "",
+     "F"
+    ],
+    "4": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "5": [
+     "C",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "6": [
+     "C",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "7": [
+     "C",
+     "C",
+     "CN",
+     "C",
+     ""
+    ],
+    "8": [
+     "CP",
+     "C",
+     "C",
+     "CP",
+     ""
+    ],
+    "9": [
+     "",
+     "C",
+     "C",
+     "",
+     "C"
+    ],
+    "10": [
+     "",
+     "C",
+     "",
+     "",
+     "CP"
+    ],
+    "11": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "12": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   "rush": {
+    "2": [
+     "RX",
+     "RX",
+     "RX",
+     "-11"
+    ],
+    "3": [
+     "RX",
+     "RX",
+     "RX",
+     "-7"
+    ],
+    "4": [
+     "X",
+     "RX",
+     "RX",
+     "RUN"
+    ],
+    "5": [
+     "",
+     "X",
+     "RX",
+     "-8"
+    ],
+    "6": [
+     "",
+     "X",
+     "RX",
+     "-6"
+    ],
+    "7": [
+     "",
+     "X",
+     "RX",
+     "-3"
+    ],
+    "8": [
+     "",
+     "X",
+     "X",
+     "-5"
+    ],
+    "9": [
+     "",
+     "RX",
+     "X",
+     "-11"
+    ],
+    "10": [
+     "X",
+     "",
+     "X",
+     "RUN"
+    ],
+    "11": [
+     "X",
+     "R",
+     "X",
+     "RUN"
+    ],
+    "12": [
+     "",
+     "X",
+     "X",
+     "RUN"
+    ]
+   }
+  },
+  "Cole": {
+   "num": "QB2",
+   "rating": -6,
+   "imp": "Import",
+   "name": "Vernon Cole",
+   "passing": {
+    "2": [
+     "C",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "3": [
+     "C",
+     "C",
+     "",
+     "",
+     ""
+    ],
+    "4": [
+     "CP",
+     "",
+     "",
+     "",
+     "CP"
+    ],
+    "5": [
+     "C",
+     "C",
+     "C",
+     "",
+     "C"
+    ],
+    "6": [
+     "C",
+     "CP",
+     "C",
+     "C",
+     ""
+    ],
+    "7": [
+     "C",
+     "C",
+     "CN",
+     "C",
+     ""
+    ],
+    "8": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "9": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "10": [
+     "F",
+     "",
+     "P",
+     "",
+     ""
+    ],
+    "11": [
+     "F",
+     "",
+     "",
+     "P",
+     ""
+    ],
+    "12": [
+     "",
+     "",
+     "",
+     "P",
+     ""
+    ]
+   },
+   "rush": {
+    "2": [
+     "RX",
+     "RX",
+     "RX",
+     "RUN"
+    ],
+    "3": [
+     "RX",
+     "RX",
+     "RX",
+     "-6"
+    ],
+    "4": [
+     "X",
+     "RX",
+     "RX",
+     "RUN"
+    ],
+    "5": [
+     "",
+     "X",
+     "RX",
+     "-3"
+    ],
+    "6": [
+     "",
+     "X",
+     "RX",
+     "-9"
+    ],
+    "7": [
+     "",
+     "X",
+     "RX",
+     "-4"
+    ],
+    "8": [
+     "",
+     "",
+     "X",
+     "-8"
+    ],
+    "9": [
+     "",
+     "",
+     "X",
+     "-6"
+    ],
+    "10": [
+     "",
+     "X",
+     "X",
+     "-5"
+    ],
+    "11": [
+     "",
+     "R",
+     "X",
+     "RUN"
+    ],
+    "12": [
+     "",
+     "X",
+     "R",
+     "RUN"
+    ]
+   }
+  }
+ },
+ "qb_running": {
+  "Ploen": {
+   "2": [
+    "4",
+    "4",
+    "5",
+    "5",
+    "5F"
+   ],
+   "3": [
+    "8",
+    "9P",
+    "11",
+    "12",
+    "12"
+   ],
+   "4": [
+    "-1",
+    "-1",
+    "-1",
+    "0P",
+    "1"
+   ],
+   "5": [
+    "2",
+    "4",
+    "5",
+    "5",
+    "9"
+   ],
+   "6": [
+    "-2",
+    "-1",
+    "1",
+    "2",
+    "3"
+   ],
+   "7": [
+    "5",
+    "6",
+    "6N",
+    "9A",
+    "13"
+   ],
+   "8": [
+    "5",
+    "10",
+    "13",
+    "14",
+    "15"
+   ],
+   "9": [
+    "0P",
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "10": [
+    "4",
+    "8",
+    "9",
+    "9",
+    "11"
+   ],
+   "11": [
+    "0",
+    "0",
+    "0",
+    "1",
+    "2P"
+   ],
+   "12": [
+    "15",
+    "16",
+    "19",
+    "22",
+    "24"
+   ]
+  },
+  "Cole": {
+   "2": [
+    "6",
+    "6",
+    "8",
+    "9",
+    "10F"
+   ],
+   "3": [
+    "12",
+    "14",
+    "16",
+    "16",
+    "17"
+   ],
+   "4": [
+    "-2",
+    "-2",
+    "-2",
+    "-1",
+    "0"
+   ],
+   "5": [
+    "3",
+    "6",
+    "8",
+    "11",
+    "11P"
+   ],
+   "6": [
+    "-2",
+    "-1",
+    "0P",
+    "1",
+    "3"
+   ],
+   "7": [
+    "3",
+    "7",
+    "7N",
+    "10A",
+    "14"
+   ],
+   "8": [
+    "3",
+    "3",
+    "4",
+    "8",
+    "9"
+   ],
+   "9": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "10": [
+    "4P",
+    "5",
+    "7",
+    "11",
+    "14"
+   ],
+   "11": [
+    "0",
+    "0",
+    "0",
+    "1",
+    "2"
+   ],
+   "12": [
+    "11",
+    "13",
+    "13",
+    "15",
+    "22"
+   ]
+  }
+ },
+ "backs": {
+  "Lewis": {
+   "num": "RB1",
+   "pos": "HB",
+   "rating": -6,
+   "imp": "Import",
+   "name": "Leo Lewis",
+   "run": {
+    "2": [
+     "4",
+     "6",
+     "8",
+     "8",
+     "8"
+    ],
+    "3": [
+     "12",
+     "12",
+     "14",
+     "16",
+     "18"
+    ],
+    "4": [
+     "-2",
+     "-2",
+     "-2",
+     "-1",
+     "0"
+    ],
+    "5": [
+     "5",
+     "9",
+     "13",
+     "13",
+     "16P"
+    ],
+    "6": [
+     "-1",
+     "1P",
+     "2",
+     "3",
+     "4"
+    ],
+    "7": [
+     "3",
+     "4",
+     "6N",
+     "9A",
+     "9"
+    ],
+    "8": [
+     "4",
+     "5F",
+     "7",
+     "10",
+     "11"
+    ],
+    "9": [
+     "2",
+     "3",
+     "4",
+     "6",
+     "7"
+    ],
+    "10": [
+     "4",
+     "5",
+     "6",
+     "10",
+     "12"
+    ],
+    "11": [
+     "-1P",
+     "-1",
+     "-1",
+     "0",
+     "1"
+    ],
+    "12": [
+     "11",
+     "11",
+     "11",
+     "12",
+     "85"
+    ]
+   },
+   "rec": {
+    "2": [
+     "6",
+     "21",
+     ""
+    ],
+    "3": [
+     "11",
+     "13",
+     ""
+    ],
+    "4": [
+     "8*",
+     "12",
+     ""
+    ],
+    "5": [
+     "10*",
+     "10",
+     ""
+    ],
+    "6": [
+     "1",
+     "11",
+     ""
+    ],
+    "7": [
+     "-1",
+     "13",
+     ""
+    ],
+    "8": [
+     "-2",
+     "8",
+     ""
+    ],
+    "9": [
+     "7",
+     "14",
+     ""
+    ],
+    "10": [
+     "0",
+     "16",
+     ""
+    ],
+    "11": [
+     "5*",
+     "15",
+     ""
+    ],
+    "12": [
+     "6",
+     "78",
+     ""
+    ]
+   }
+  },
+  "James": {
+   "num": "RB2",
+   "pos": "FB",
+   "rating": -5,
+   "imp": "",
+   "name": "Gerry James",
+   "run": {
+    "2": [
+     "2",
+     "4",
+     "5",
+     "7",
+     "9"
+    ],
+    "3": [
+     "10",
+     "11",
+     "12",
+     "14",
+     "15"
+    ],
+    "4": [
+     "-3",
+     "-3",
+     "-3",
+     "-2",
+     "-1"
+    ],
+    "5": [
+     "6",
+     "7",
+     "8",
+     "9",
+     "11P"
+    ],
+    "6": [
+     "0F",
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "7": [
+     "-1",
+     "0",
+     "1N",
+     "1A",
+     "2"
+    ],
+    "8": [
+     "3",
+     "7",
+     "7",
+     "10",
+     "11"
+    ],
+    "9": [
+     "2P",
+     "2",
+     "5",
+     "7",
+     "8"
+    ],
+    "10": [
+     "-2",
+     "-2P",
+     "-2",
+     "-1",
+     "0"
+    ],
+    "11": [
+     "9",
+     "9",
+     "9",
+     "9",
+     "10"
+    ],
+    "12": [
+     "10",
+     "13",
+     "14",
+     "17",
+     "28"
+    ]
+   },
+   "rec": {
+    "2": [
+     "5*",
+     "13",
+     ""
+    ],
+    "3": [
+     "4*",
+     "8",
+     ""
+    ],
+    "4": [
+     "-1",
+     "14",
+     ""
+    ],
+    "5": [
+     "2",
+     "10",
+     ""
+    ],
+    "6": [
+     "10*",
+     "9",
+     ""
+    ],
+    "7": [
+     "1",
+     "11",
+     ""
+    ],
+    "8": [
+     "0",
+     "10",
+     ""
+    ],
+    "9": [
+     "3",
+     "16",
+     ""
+    ],
+    "10": [
+     "9",
+     "12",
+     ""
+    ],
+    "11": [
+     "6",
+     "13",
+     ""
+    ],
+    "12": [
+     "5",
+     "15",
+     ""
+    ]
+   }
+  },
+  "Shepard": {
+   "num": "RB3",
+   "pos": "HB/FB/WB/TE",
+   "rating": -1,
+   "imp": "Import",
+   "name": "Charlie Shepard",
+   "run": {
+    "2": [
+     "3",
+     "3",
+     "5",
+     "7",
+     "7"
+    ],
+    "3": [
+     "11",
+     "13",
+     "13",
+     "14",
+     "16"
+    ],
+    "4": [
+     "-3",
+     "-3",
+     "-3",
+     "-2",
+     "-1"
+    ],
+    "5": [
+     "2",
+     "6",
+     "7",
+     "10",
+     "13P"
+    ],
+    "6": [
+     "-2",
+     "0",
+     "1",
+     "3",
+     "5P"
+    ],
+    "7": [
+     "0",
+     "2",
+     "3N",
+     "4A",
+     "4"
+    ],
+    "8": [
+     "1",
+     "3F",
+     "4",
+     "4",
+     "7"
+    ],
+    "9": [
+     "2",
+     "4F",
+     "5",
+     "6",
+     "8"
+    ],
+    "10": [
+     "4P",
+     "10F",
+     "14",
+     "17",
+     "19"
+    ],
+    "11": [
+     "-1",
+     "-1",
+     "-1",
+     "0",
+     "1"
+    ],
+    "12": [
+     "11",
+     "14",
+     "18",
+     "22",
+     "25"
+    ]
+   },
+   "rec": {
+    "2": [
+     "4*",
+     "13",
+     ""
+    ],
+    "3": [
+     "6*",
+     "11",
+     ""
+    ],
+    "4": [
+     "9",
+     "8",
+     ""
+    ],
+    "5": [
+     "2*",
+     "16",
+     ""
+    ],
+    "6": [
+     "1",
+     "9",
+     ""
+    ],
+    "7": [
+     "-1",
+     "13",
+     ""
+    ],
+    "8": [
+     "-2",
+     "10",
+     ""
+    ],
+    "9": [
+     "7",
+     "12",
+     ""
+    ],
+    "10": [
+     "11",
+     "11",
+     ""
+    ],
+    "11": [
+     "3",
+     "13",
+     ""
+    ],
+    "12": [
+     "5",
+     "18",
+     ""
+    ]
+   }
+  },
+  "Jauch": {
+   "num": "RB4",
+   "pos": "HB/FB/WB/TE",
+   "rating": -1,
+   "imp": "Import",
+   "name": "Ray Jauch",
+   "run": {
+    "2": [
+     "-1",
+     "1",
+     "2",
+     "2F",
+     "4"
+    ],
+    "3": [
+     "10",
+     "11",
+     "12",
+     "13",
+     "14"
+    ],
+    "4": [
+     "-3",
+     "-3",
+     "-3",
+     "-2",
+     "-1P"
+    ],
+    "5": [
+     "6",
+     "9",
+     "11F",
+     "12",
+     "12"
+    ],
+    "6": [
+     "-2",
+     "0",
+     "2",
+     "3",
+     "4"
+    ],
+    "7": [
+     "3P",
+     "5",
+     "6N",
+     "6A",
+     "8"
+    ],
+    "8": [
+     "2",
+     "3",
+     "5",
+     "7",
+     "11"
+    ],
+    "9": [
+     "0",
+     "1",
+     "3",
+     "5",
+     "7"
+    ],
+    "10": [
+     "5",
+     "6P",
+     "7",
+     "12",
+     "14"
+    ],
+    "11": [
+     "0",
+     "0",
+     "0",
+     "1",
+     "2"
+    ],
+    "12": [
+     "9",
+     "11",
+     "16",
+     "22",
+     "49"
+    ]
+   },
+   "rec": {
+    "2": [
+     "9F",
+     "16",
+     ""
+    ],
+    "3": [
+     "2",
+     "14F",
+     ""
+    ],
+    "4": [
+     "8*",
+     "18",
+     ""
+    ],
+    "5": [
+     "1*",
+     "9",
+     ""
+    ],
+    "6": [
+     "6",
+     "10",
+     ""
+    ],
+    "7": [
+     "3",
+     "13",
+     ""
+    ],
+    "8": [
+     "0",
+     "11",
+     ""
+    ],
+    "9": [
+     "4",
+     "15",
+     ""
+    ],
+    "10": [
+     "5",
+     "12",
+     ""
+    ],
+    "11": [
+     "11*",
+     "19",
+     ""
+    ],
+    "12": [
+     "7",
+     "34",
+     ""
+    ]
+   }
+  },
+  "Kehrer": {
+   "num": "RB5",
+   "pos": "HB/FB/SE/WB/TE/FL",
+   "rating": -5,
+   "imp": "Import",
+   "name": "Tony Kehrer",
+   "run": {
+    "2": [
+     "5P",
+     "6",
+     "7",
+     "9",
+     "11"
+    ],
+    "3": [
+     "11",
+     "13",
+     "15",
+     "17",
+     "18"
+    ],
+    "4": [
+     "-3",
+     "-3",
+     "-3",
+     "-2",
+     "-1"
+    ],
+    "5": [
+     "-1",
+     "1",
+     "1",
+     "2",
+     "2P"
+    ],
+    "6": [
+     "-1",
+     "0",
+     "0",
+     "1",
+     "1"
+    ],
+    "7": [
+     "-1",
+     "1",
+     "2N",
+     "2A",
+     "3"
+    ],
+    "8": [
+     "4",
+     "6P",
+     "7",
+     "10",
+     "13"
+    ],
+    "9": [
+     "-1",
+     "1",
+     "4",
+     "6",
+     "9"
+    ],
+    "10": [
+     "0",
+     "3",
+     "6",
+     "8",
+     "9"
+    ],
+    "11": [
+     "5",
+     "5",
+     "5",
+     "6P",
+     "7"
+    ],
+    "12": [
+     "7",
+     "8",
+     "9P",
+     "11",
+     "13"
+    ]
+   },
+   "rec": {
+    "2": [
+     "8",
+     "",
+     ""
+    ],
+    "3": [
+     "5*",
+     "",
+     ""
+    ],
+    "4": [
+     "4*",
+     "",
+     ""
+    ],
+    "5": [
+     "2*",
+     "",
+     ""
+    ],
+    "6": [
+     "1",
+     "",
+     ""
+    ],
+    "7": [
+     "0",
+     "",
+     ""
+    ],
+    "8": [
+     "-1",
+     "",
+     ""
+    ],
+    "9": [
+     "3",
+     "",
+     ""
+    ],
+    "10": [
+     "8",
+     "",
+     ""
+    ],
+    "11": [
+     "7",
+     "",
+     ""
+    ],
+    "12": [
+     "10",
+     "",
+     ""
+    ]
+   }
+  }
+ },
+ "receivers": {
+  "Jansen": {
+   "pos": "SE/FL",
+   "rating": 5,
+   "imp": "",
+   "name": "Henry Jansen",
+   "rec": {
+    "2": [
+     "6F",
+     "21",
+     ""
+    ],
+    "3": [
+     "7",
+     "13",
+     ""
+    ],
+    "4": [
+     "9",
+     "19",
+     ""
+    ],
+    "5": [
+     "5",
+     "8",
+     ""
+    ],
+    "6": [
+     "0",
+     "15",
+     ""
+    ],
+    "7": [
+     "1",
+     "13",
+     ""
+    ],
+    "8": [
+     "2",
+     "9",
+     ""
+    ],
+    "9": [
+     "12",
+     "10",
+     ""
+    ],
+    "10": [
+     "3",
+     "18",
+     ""
+    ],
+    "11": [
+     "-2",
+     "12",
+     ""
+    ],
+    "12": [
+     "4",
+     "17",
+     ""
+    ]
+   }
+  },
+  "Pitts": {
+   "pos": "SE",
+   "rating": -2,
+   "imp": "Import",
+   "name": "Ernie Pitts",
+   "rec": {
+    "2": [
+     "7F",
+     "10",
+     "62"
+    ],
+    "3": [
+     "3",
+     "18",
+     "21F"
+    ],
+    "4": [
+     "5",
+     "16F",
+     "22"
+    ],
+    "5": [
+     "11",
+     "10",
+     "47"
+    ],
+    "6": [
+     "1",
+     "9",
+     "23"
+    ],
+    "7": [
+     "2",
+     "12",
+     "34"
+    ],
+    "8": [
+     "4",
+     "14",
+     "27"
+    ],
+    "9": [
+     "0",
+     "13",
+     "30"
+    ],
+    "10": [
+     "5",
+     "11",
+     "37"
+    ],
+    "11": [
+     "-2",
+     "19",
+     "56"
+    ],
+    "12": [
+     "6",
+     "15",
+     "81"
+    ]
+   }
+  },
+  "Funston": {
+   "pos": "FL",
+   "rating": -6,
+   "imp": "Import",
+   "name": "Farrell Funston",
+   "rec": {
+    "2": [
+     "8",
+     "16",
+     "42"
+    ],
+    "3": [
+     "-2",
+     "9",
+     "40"
+    ],
+    "4": [
+     "4",
+     "18",
+     "47"
+    ],
+    "5": [
+     "7",
+     "14F",
+     "37"
+    ],
+    "6": [
+     "2",
+     "8",
+     "20"
+    ],
+    "7": [
+     "1",
+     "15",
+     "26"
+    ],
+    "8": [
+     "3",
+     "13",
+     "31"
+    ],
+    "9": [
+     "5",
+     "12",
+     "33"
+    ],
+    "10": [
+     "11",
+     "20",
+     "41"
+    ],
+    "11": [
+     "6F",
+     "10",
+     "34"
+    ],
+    "12": [
+     "9",
+     "11",
+     "49"
+    ]
+   }
+  }
+ },
+ "place_kicking": {
+  "name": "Gerry James",
+  "fg_cols": [
+   "1-20",
+   "21-30",
+   "31-40",
+   "41-50",
+   "51-55",
+   "56-60"
+  ],
+  "fg": {
+   "2": "SG GD 39B 39B - - -",
+   "3": "SG 39B 42B 38A - - -",
+   "4": "SG GD 45B GD - - -",
+   "5": "SG GD 35B GD - - -",
+   "6": "GD GD 31B 36B - - -",
+   "7": "GD GD GD 41B - - -",
+   "8": "GD GD GD 34B - - -",
+   "9": "GD 38A 39A 44A - - -",
+   "10": "GD 41B 36A 37A - - -",
+   "11": "GD 40B 34A 39A - - -",
+   "12": "GD 43B GD 38B - - -"
+  },
+  "convert": {
+   "2": [
+    "WD",
+    ""
+   ],
+   "3": [
+    "GD",
+    ""
+   ],
+   "4": [
+    "GD",
+    ""
+   ],
+   "5": [
+    "GD",
+    ""
+   ],
+   "6": [
+    "GD",
+    ""
+   ],
+   "7": [
+    "GD",
+    ""
+   ],
+   "8": [
+    "GD",
+    ""
+   ],
+   "9": [
+    "GD",
+    ""
+   ],
+   "10": [
+    "GD",
+    ""
+   ],
+   "11": [
+    "WD",
+    ""
+   ],
+   "12": [
+    "GD",
+    ""
+   ]
+  }
+ },
+ "punt_kickoff": {
+  "name": "Charlie Shepard",
+  "punter": "Charlie Shepard",
+  "kicker": "Gordie Rowland",
+  "punt": {
+   "2": [
+    "37",
+    "81",
+    "B"
+   ],
+   "3": [
+    "39",
+    "F",
+    "OoB"
+   ],
+   "4": [
+    "38",
+    "72P",
+    "A"
+   ],
+   "5": [
+    "-K2-",
+    "44P",
+    "A"
+   ],
+   "6": [
+    "-K2-",
+    "55",
+    "B"
+   ],
+   "7": [
+    "40",
+    "50P",
+    "B"
+   ],
+   "8": [
+    "44",
+    "53",
+    "A"
+   ],
+   "9": [
+    "41",
+    "58P",
+    "A"
+   ],
+   "10": [
+    "40",
+    "45",
+    "B"
+   ],
+   "11": [
+    "39",
+    "62",
+    "A"
+   ],
+   "12": [
+    "34",
+    "95",
+    "B"
+   ]
+  },
+  "kickoff": {
+   "2": [
+    "90",
+    "-25",
+    "A",
+    "19"
+   ],
+   "3": [
+    "73",
+    "-8",
+    "B",
+    "15R"
+   ],
+   "4": [
+    "64",
+    "1",
+    "B",
+    "14"
+   ],
+   "5": [
+    "46",
+    "19",
+    "A",
+    "16"
+   ],
+   "6": [
+    "53",
+    "12",
+    "B",
+    "19"
+   ],
+   "7": [
+    "40",
+    "25",
+    "A",
+    "20"
+   ],
+   "8": [
+    "44",
+    "21",
+    "A",
+    "15"
+   ],
+   "9": [
+    "46",
+    "19",
+    "B",
+    "17"
+   ],
+   "10": [
+    "53",
+    "12",
+    "A",
+    "17R"
+   ],
+   "11": [
+    "56",
+    "9",
+    "B",
+    "18"
+   ],
+   "12": [
+    "83",
+    "-18",
+    "B",
+    "19"
+   ]
+  }
+ },
+ "kickoff_return": {
+  "selector": {
+   "2": "Lewis",
+   "3": "Lewis",
+   "4": "Lewis",
+   "5": "Lewis",
+   "6": "Lewis",
+   "7": "Jauch",
+   "8": "Shannon",
+   "9": "Shannon",
+   "10": "Shannon",
+   "11": "Jauch",
+   "12": "Jauch"
+  },
+  "Lewis": {
+   "2": [
+    "20F",
+    "28"
+   ],
+   "3": [
+    "26",
+    "22"
+   ],
+   "4": [
+    "19",
+    "45"
+   ],
+   "5": [
+    "23",
+    "27"
+   ],
+   "6": [
+    "0",
+    "35"
+   ],
+   "7": [
+    "33",
+    "9"
+   ],
+   "8": [
+    "7",
+    "41"
+   ],
+   "9": [
+    "29",
+    "48"
+   ],
+   "10": [
+    "15",
+    "27"
+   ],
+   "11": [
+    "35",
+    "33"
+   ],
+   "12": [
+    "16",
+    "82"
+   ]
+  },
+  "Jauch": {
+   "2": [
+    "18",
+    "26F"
+   ],
+   "3": [
+    "20",
+    "54"
+   ],
+   "4": [
+    "32",
+    "36"
+   ],
+   "5": [
+    "35",
+    "52"
+   ],
+   "6": [
+    "1",
+    "37"
+   ],
+   "7": [
+    "31",
+    "14"
+   ],
+   "8": [
+    "7",
+    "33"
+   ],
+   "9": [
+    "36",
+    "45"
+   ],
+   "10": [
+    "18",
+    "50"
+   ],
+   "11": [
+    "37",
+    "32"
+   ],
+   "12": [
+    "17",
+    "47"
+   ]
+  },
+  "Shannon": {
+   "2": [
+    "17",
+    "29F"
+   ],
+   "3": [
+    "25",
+    "24"
+   ],
+   "4": [
+    "16",
+    "26"
+   ],
+   "5": [
+    "24",
+    "26"
+   ],
+   "6": [
+    "0",
+    "37"
+   ],
+   "7": [
+    "25",
+    "9"
+   ],
+   "8": [
+    "6",
+    "32"
+   ],
+   "9": [
+    "23",
+    "38"
+   ],
+   "10": [
+    "19",
+    "27"
+   ],
+   "11": [
+    "22",
+    "32"
+   ],
+   "12": [
+    "17F",
+    "47"
+   ]
+  }
+ },
+ "punt_return": {
+  "selector": {
+   "2": "Jansen",
+   "3": "Jansen",
+   "4": "Jansen",
+   "5": "Jansen",
+   "6": "Jansen",
+   "7": "Latourelle",
+   "8": "Latourelle",
+   "9": "Latourelle",
+   "10": "Rowland",
+   "11": "Rowland",
+   "12": "Rowland"
+  },
+  "Jansen": {
+   "2": [
+    "-2",
+    "4"
+   ],
+   "3": [
+    "5",
+    "6F"
+   ],
+   "4": [
+    "-1P",
+    "10"
+   ],
+   "5": [
+    "2F",
+    "8"
+   ],
+   "6": [
+    "1",
+    "10P"
+   ],
+   "7": [
+    "0",
+    "12"
+   ],
+   "8": [
+    "3",
+    "11"
+   ],
+   "9": [
+    "4",
+    "9"
+   ],
+   "10": [
+    "0",
+    "2P"
+   ],
+   "11": [
+    "-1",
+    "3"
+   ],
+   "12": [
+    "10",
+    "13"
+   ]
+  },
+  "Latourelle": {
+   "2": [
+    "-1",
+    "7"
+   ],
+   "3": [
+    "1P",
+    "2P"
+   ],
+   "4": [
+    "3F",
+    "4"
+   ],
+   "5": [
+    "0",
+    "15P"
+   ],
+   "6": [
+    "-1",
+    "3"
+   ],
+   "7": [
+    "2",
+    "2"
+   ],
+   "8": [
+    "0",
+    "10"
+   ],
+   "9": [
+    "2",
+    "9"
+   ],
+   "10": [
+    "-2",
+    "11"
+   ],
+   "11": [
+    "11",
+    "12P"
+   ],
+   "12": [
+    "5",
+    "17"
+   ]
+  },
+  "Rowland": {
+   "2": [
+    "11P",
+    "14"
+   ],
+   "3": [
+    "1",
+    "11"
+   ],
+   "4": [
+    "3",
+    "12P"
+   ],
+   "5": [
+    "2P",
+    "7"
+   ],
+   "6": [
+    "1",
+    "15"
+   ],
+   "7": [
+    "-2",
+    "4"
+   ],
+   "8": [
+    "1",
+    "9"
+   ],
+   "9": [
+    "0",
+    "13"
+   ],
+   "10": [
+    "-1",
+    "1"
+   ],
+   "11": [
+    "12P",
+    "19"
+   ],
+   "12": [
+    "7",
+    "17"
+   ]
+  }
+ },
+ "dtc": {
+  "team": "Winnipeg Blue Bombers",
+  "ratings": {
+   "run": "",
+   "pass_s": "",
+   "pass_m": "",
+   "pass_l": ""
+  },
+  "turnovers": {
+   "2": [
+    4,
+    "",
+    1
+   ],
+   "3": [
+    1,
+    "F",
+    3
+   ],
+   "4": [
+    3,
+    "",
+    1
+   ],
+   "5": [
+    1,
+    "F",
+    6
+   ],
+   "6": [
+    1,
+    "",
+    1
+   ],
+   "7": [
+    2,
+    "F",
+    ""
+   ],
+   "8": [
+    1,
+    "",
+    ""
+   ],
+   "9": [
+    1,
+    "",
+    ""
+   ],
+   "10": [
+    1,
+    "",
+    ""
+   ],
+   "11": [
+    2,
+    "",
+    ""
+   ],
+   "12": [
+    1,
+    "",
+    1
+   ]
+  },
+  "run": {
+   "2": [
+    "+2",
+    ""
+   ],
+   "3": [
+    "+1",
+    ""
+   ],
+   "4": [
+    "+1",
+    "P"
+   ],
+   "5": [
+    "NC",
+    ""
+   ],
+   "6": [
+    "NC",
+    ""
+   ],
+   "7": [
+    "NC",
+    ""
+   ],
+   "8": [
+    "NC",
+    ""
+   ],
+   "9": [
+    "-1",
+    ""
+   ],
+   "10": [
+    "-1",
+    ""
+   ],
+   "11": [
+    "-1",
+    ""
+   ],
+   "12": [
+    "-2",
+    ""
+   ]
+  },
+  "pass_s": {
+   "2": [
+    "+1",
+    ""
+   ],
+   "3": [
+    "+1",
+    ""
+   ],
+   "4": [
+    "NC",
+    "P"
+   ],
+   "5": [
+    "NC",
+    ""
+   ],
+   "6": [
+    "NC",
+    ""
+   ],
+   "7": [
+    "NC",
+    ""
+   ],
+   "8": [
+    "-1",
+    "R"
+   ],
+   "9": [
+    "-1",
+    ""
+   ],
+   "10": [
+    "-2",
+    "X"
+   ],
+   "11": [
+    "-2",
+    ""
+   ],
+   "12": [
+    "-3",
+    ""
+   ]
+  },
+  "pass_m": {
+   "2": [
+    "+2",
+    ""
+   ],
+   "3": [
+    "+2",
+    ""
+   ],
+   "4": [
+    "+1",
+    "P"
+   ],
+   "5": [
+    "+1",
+    ""
+   ],
+   "6": [
+    "+1",
+    "X"
+   ],
+   "7": [
+    "NC",
+    "R"
+   ],
+   "8": [
+    "NC",
+    ""
+   ],
+   "9": [
+    "NC",
+    ""
+   ],
+   "10": [
+    "NC",
+    "X"
+   ],
+   "11": [
+    "-1",
+    ""
+   ],
+   "12": [
+    "-2",
+    ""
+   ]
+  },
+  "pass_l": {
+   "2": [
+    "+3",
+    ""
+   ],
+   "3": [
+    "+2",
+    "X"
+   ],
+   "4": [
+    "+2",
+    ""
+   ],
+   "5": [
+    "+1",
+    "P"
+   ],
+   "6": [
+    "+1",
+    "X"
+   ],
+   "7": [
+    "+1",
+    "R"
+   ],
+   "8": [
+    "+1",
+    "X"
+   ],
+   "9": [
+    "NC",
+    ""
+   ],
+   "10": [
+    "NC",
+    ""
+   ],
+   "11": [
+    "-1",
+    "R"
+   ],
+   "12": [
+    "-1",
+    ""
+   ]
+  }
+ },
+ "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANUAAAEECAYAAAC/VXG9AAAQAElEQVR4AezdD9xtU5kH8GeZmTLNVEZK/t9S/iUh5U/kEgn5N5qSQddMSqISGvrDRWOI4TJIka6UlIRIoXQlEfpjqJDMVU36gzEZpplmprnffa23fc8957znnPe873vOe9b93PXus9dae+29n71+63nWs57nWcv8vvwrFCgU6CsFlonyr1CgUKCvFCig6is5S2OFAhEFVKUXFAr0mQIFVH0maGlu0igwNA0XUA3NpyoPOiwUKKAali9VnnNoKFBANTSfqjzosFCggGpYvlR5zqGhQAHV0HyqyXrQ0m6/KVBA1W+KlvZGngIFVCPfBQoB+k2BAqp+U3QGtrf++uvHSSedFL///e/H3u6//uu/4oknnlgib6xwxH8UUI14B+jk9TfffPN4//vfH3vttVd8/etfj+9///vxN3/zN7HHHnvE5z73uXj44Yfj//7v/zppaiTqFFBN1meeQe1++MMfjmWWWSYuueSSCky33357rLPOOnHttdfG/vvvH3Pnzo2f/OQnhWs9+c0LqJ4kRDm0psAjjzwSz3rWsyrQ/PjHP463vvWtccopp1QXPP744/GRj3wkvvrVrwaRsMoc8T8FVCPeATp5/c9//vPxi1/8Yqwq8PzmN78ZO//d734X3/3ud+O2226L//zP/xzLH9UfBVSj+uW7eO9nP/vZ8dznPrftFZ/+9Kfj8MMPj7vuumvk51cFVG27SimkgNh9992redOBBx4Yf/7nf96UKETEW2+9NT772c/Gf//3fzetMyqZQweqUfkwg/Cev/3tb+PEE0+Mo48+Ol73utfFu9/97njGM57R9tG+/OUvF1C1pVApHGkK/Pu//3t87GMfi1NPPTXe/va3V9xKXjuimGvhbu3qzPSywqlm+heewPstt9xycdBBB8VTn/rUaj2KSt2Cb7smH3rooViwYEG7KjO+rIBqxn/i3l8QmA444IC4/vrr46/+6q9i0003jT/+4z9u2yDQnXnmmW3rzPTCAqqZ/oUn+H7mUBtttFFYAP7MZz4Txx9/fDzlKU9p2eoLX/jCeMc73tGyfBQKMqhG4V3LO/ZIgZRSPPOZz4yVV1453vKWt1QmS62ARfW+zTbb9HinmXHZMjPjNcpbTBUF/uIv/iJ23HHHWG+99ZreksXFNddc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"
+}
